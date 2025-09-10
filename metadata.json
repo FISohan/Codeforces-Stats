@@ -1,0 +1,5 @@
+{
+  "name": "Codeforces Stats & AI Coach",
+  "description": "An application that fetches a user's Codeforces statistics, visualizes them, and uses the Gemini API to provide personalized AI-powered coaching and suggestions for improvement.",
+  "requestFramePermissions": []
+}
